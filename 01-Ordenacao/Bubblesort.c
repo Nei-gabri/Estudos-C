@@ -2,7 +2,7 @@
 	Name:Bubblesort.cpp
 	Author:Edinei Gabriel 
 	Date: 11/12/26 12:54
-	Description: Programa para demostrar a implementação do metodo de ordenação Bubblesort.
+	Description: Programa para demostrar a implementaÃ§Ã£o do metodo de ordenaÃ§Ã£o Bubblesort.
 */
 
 #include<stdio.h>
@@ -20,7 +20,7 @@ main(){
 	}
 	
 	printf("\nTrocas: %d", trocas); //Aqui mostramos a quantidade de trocas
-	printf("\nComparacoes: %d", comp);//Aqui mostramos a quantidade de comparções
+	printf("\nComparacoes: %d", comp);//Aqui mostramos a quantidade de comparÃ§Ãµes
 }
 
 void Bubblesort(int *vet, int tam){
@@ -29,8 +29,8 @@ void Bubblesort(int *vet, int tam){
 	int inc = 0;
 	while(inc < fim){
 		for(int i = 0; i < fim; i++){
-			comp++; // aqui acontece a comparação
-			if(vet[i] > vet[i+1]){ //aqui define se é ordem cresente >, ou se é decrescente <.
+			comp++; // aqui acontece a comparaÃ§Ã£o
+			if(vet[i] > vet[i+1]){ //aqui define se Ã© ordem cresente >, ou se Ã© decrescente <.
 				aux = vet[i];
 				vet[i] = vet[i+1];
 				vet[i+1]=aux;
