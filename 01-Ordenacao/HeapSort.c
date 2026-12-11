@@ -3,12 +3,12 @@
     Name:HeapSort.cpp
     Author: Edinei gabriel
     Date: 10/11/26 10:51
-    Description: DemostraÁ„o do metodo de ordenaÁ„o heap sort
+    Description: Demostra√ß√£o do metodo de ordena√ß√£o heap sort
 */
 
 #include<stdio.h>
 
-//PrototipaÁ„o
+//Prototipa√ß√£o
 void heapfy(int*, int, int);
 void heapSort(int *, int);
 void swap(int *, int *);
@@ -31,7 +31,7 @@ main(){
     return 0;
 }
 
-//funÁ„o principal que monta a arvore e submete a funÁ„o recursiva heapfy para verificar se as regras de MAX heap ou MIN heap est„o sendo atendidas
+//fun√ß√£o principal que monta a arvore e submete a fun√ß√£o recursiva heapfy para verificar se as regras de MAX heap ou MIN heap est√£o sendo atendidas
 void heapSort(int *v, int n){
 
     //1. constroi um MAX heap
@@ -44,7 +44,7 @@ void heapSort(int *v, int n){
         // move o elemento atual (maior) no caso do MAX heap) para o fim do vetor
         swap(&v[0], &v[i]);
 
-        //invoca a funÁ„o heapfy na raiz para restaurar as propriedades do heap
+        //invoca a fun√ß√£o heapfy na raiz para restaurar as propriedades do heap
         heapfy(v, i, 0);
     }
 
@@ -59,7 +59,7 @@ void imprimir(int vet[]){
     printf("\n");
 }
 
-//funÁ„o que realiza o heapfy, ou seja, testa se o pai e maior que o filho (MAX Heap) ou se o pai È menor que o filho (MIN Heap) e faz a troca
+//fun√ß√£o que realiza o heapfy, ou seja, testa se o pai e maior que o filho (MAX Heap) ou se o pai √© menor que o filho (MIN Heap) e faz a troca
 void heapfy(int *v, int n, int i){
 
     int maior = i; //inicializa o maior como a raiz
@@ -84,7 +84,7 @@ void heapfy(int *v, int n, int i){
     }
 }
 
-//funÁ„o que realiza a troca do ultimo elemento
+//fun√ß√£o que realiza a troca do ultimo elemento
 // com o primeiro elemento
 void swap(int *a, int *b){
 
