@@ -2,11 +2,11 @@
 	Name: MergeSort.cpp  
 	Author: Edinei gabriel
 	Date: 18/10/26 11:13
-	Description: Implementação do metodo de ordenação Merge Sort
+	Description: ImplementaÃ§Ã£o do metodo de ordenaÃ§Ã£o Merge Sort
 */
 
 #include <stdio.h>
-//prototipação
+//prototipaÃ§Ã£o
 void MergeSort(int *,int, int); //Quebra tudo em uma unica unidade
 void Merge(int *, int, int, int); //Mescla todos os sub-vetores
 
@@ -22,7 +22,7 @@ main()
 			printf("%d|", vet[i]);
 		}
 }
-// função recursiva para quebrar todo o conjunto de dados em diversos vetores "Logicos"
+// funÃ§Ã£o recursiva para quebrar todo o conjunto de dados em diversos vetores "Logicos"
 void MergeSort(int *V, int inicio, int fim)
 {
 	if(inicio < fim)
@@ -34,7 +34,7 @@ void MergeSort(int *V, int inicio, int fim)
 	}	
 }
 
-//função para juntar os sub-vetores divididos por Merge Sort
+//funÃ§Ã£o para juntar os sub-vetores divididos por Merge Sort
 void Merge(int *V, int inicio, int meio, int fim)
 {
 	int i, j, k;
