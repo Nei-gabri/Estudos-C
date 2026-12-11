@@ -2,11 +2,11 @@
 	Name:QuickSort.cpp 
 	Author: edinei gabriel
 	Date: 17/11/26 10:46
-	Description: Programa para implementar o algoritimo de ordenação Quick Sort
+	Description: Programa para implementar o algoritimo de ordenaÃ§Ã£o Quick Sort
 */
 
 #include<stdio.h>
-//Seção de prototipaçao
+//SeÃ§Ã£o de prototipaÃ§ao
 void swap(int *, int *);
 int partition(int *, int, int);
 void quickSort(int *, int, int);
@@ -28,7 +28,7 @@ main(){
 		printf("%d|", vet[i]);
 	}
 }
-//Função que realiza as analises nas particoes do conjunto de dados
+//FunÃ§Ã£o que realiza as analises nas particoes do conjunto de dados
 int partition(int *V, int inicio, int fim){
 	int pivot = V[inicio];
 	int i = (fim+1);
@@ -41,7 +41,7 @@ int partition(int *V, int inicio, int fim){
 	swap(&V[i-1], &V[inicio]);
 	return(i-1);
 }
-//função principal quick sort
+//funÃ§Ã£o principal quick sort
 void quickSort(int *V, int inicio, int fim){
 	if(inicio < fim){
 		int pivot = partition(V, inicio, fim);
@@ -49,7 +49,7 @@ void quickSort(int *V, int inicio, int fim){
 		quickSort(V, pivot+1, fim);//Lado Direito
 	}
 };
-//função para realizar a troca de elementos entre suas posições
+//funÃ§Ã£o para realizar a troca de elementos entre suas posiÃ§Ãµes
 void swap(int *a, int *b){
 	int aux = *a;
 	     *a = *b;
