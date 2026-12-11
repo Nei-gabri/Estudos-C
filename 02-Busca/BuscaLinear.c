@@ -30,7 +30,7 @@ main()
 	if(achou >= 0){
 		printf("\n O elemento se encontra no Indice: %d", achou);
 	}else{
-		printf("\nElemento n„o encontrado");
+		printf("\nElemento n√£o encontrado");
 	}
 	    printf("\nForam feitas %d comparacoes", comp);
 }
